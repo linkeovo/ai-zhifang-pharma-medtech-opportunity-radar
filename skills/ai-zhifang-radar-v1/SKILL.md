@@ -1,9 +1,9 @@
 ---
-name: ai-zhifang-pharma-medtech-opportunity-radar
+name: ai-zhifang-radar-v1
 description: 面向医药、生物科技、医疗器械、IVD、CRO/CDMO及相关医疗健康企业，在高管会面前完成全网企业调研、组织与决策链还原、痛点证据分析、AI智访合作适配评估及会谈策略设计。
 ---
 
-# AI Zhifang Pharma & MedTech Executive Opportunity Radar Skill v1.0
+# AI智访雷达 Skill v1.0
 
 ## 一、部署方式
 

@@ -1,11 +1,9 @@
 ---
-name: ai-zhifang-pharma-medtech-executive-profile-radar
-version: 2.0
-language: zh-CN
+name: ai-zhifang-radar-v2
 description: 面向医药、医疗器械及相关医疗健康企业，以“高管本人履历”为核心、以公司业务与收入结构为辅助、以内部联系与既往合作语料为增强，生成可核验的高管研究、会谈切入和合作线索报告。
 ---
 
-# AI智访｜医药与医疗器械高管履历与合作切入雷达 Skill v2.0
+# AI智访雷达 Skill v2.0
 
 ## 一、版本定位
 
